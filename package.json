@@ -1,0 +1,12 @@
+{
+  "name": "state-machines",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build.ts"
+  },
+  "dependencies": {
+    "elkjs": "^0.12.2",
+    "marked": "^18.4.4"
+  }
+}
