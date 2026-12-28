@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "prebuild": "bun install --frozen-lockfile",
     "build": "bun build.ts"
   },
   "dependencies": {
